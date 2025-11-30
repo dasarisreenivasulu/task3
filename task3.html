@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Advanced Web Development Tasks</title>
+    <link rel="stylesheet" href="task3.css">
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <h1>Advanced Web Development Practice</h1>
+    </header>
+
+    <!-- MAIN GRID (Responsive) -->
+    <main class="container">
+
+        <!-- QUIZ SECTION -->
+        <section class="card" id="quizSection">
+            <h2>JavaScript Quiz</h2>
+            <div id="quizContainer"></div>
+            <button id="nextBtn">Next Question</button>
+            <p id="quizResult"></p>
+        </section>
+
+        <!-- IMAGE CAROUSEL -->
+        <section class="card" id="carouselSection">
+            <h2>Image Carousel</h2>
+            <div class="carousel">
+                <img id="carouselImage" src="https://picsum.photos/500/300?random=1">
+            </div>
+            <div class="carousel-buttons">
+                <button id="prevBtn">Prev</button>
+                <button id="nextImageBtn">Next</button>
+            </div>
+        </section>
+
+        <!-- API FETCH -->
+        <section class="card" id="apiSection">
+            <h2>API Fetch Demo</h2>
+
+            <button id="jokeBtn">Get a Joke</button>
+            <p id="jokeOutput"></p>
+
+            <button id="weatherBtn">Get Weather (Delhi)</button>
+            <p id="weatherOutput"></p>
+        </section>
+
+    </main>
+
+<script src="task3.js"></script>
+</body>
+</html>
